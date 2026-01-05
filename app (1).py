@@ -8,7 +8,7 @@ import numpy as np
 st.set_page_config(page_title="Smart Budget & Expense Tracker", page_icon="💰", layout="centered")
 
 st.title("💰 Smart Budget & Expense Tracker")
-st.caption("No AI | No API keys | Finance-first logic")
+st.caption("Developed by Prof.Shalini Velappan, IIM Trichy")
 
 st.divider()
 
